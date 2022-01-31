@@ -1,0 +1,1 @@
+Here the rules on the product use should be written. (E.g. warnings on the cancelation of the event; rules of the product usage before the registration)
